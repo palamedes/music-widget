@@ -8,6 +8,10 @@ Sign in once with your DI.FM account. Pick DI.FM or RadioTunes and you get your 
 favorites list from that site. Click a channel and it plays. The music keeps going in
 the background, and your keyboard's media keys control it.
 
+<p align="center">
+  <img src="docs/screenshot.png" width="401" alt="Music Widget on a Plasma desktop: DI.FM and RadioTunes tabs, a favorites list with channel art and stars, and a now-playing bar showing the artist, track and album art, with volume and a 320k MP3 quality button">
+</p>
+
 > [!IMPORTANT]
 > **This is an unofficial, fan-made project.** DI.FM, RadioTunes and AudioAddict (the
 > company that runs them) did not make it and do not endorse or support it. It needs a
