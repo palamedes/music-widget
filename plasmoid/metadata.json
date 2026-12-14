@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "palamedes"
+            }
+        ],
+        "Category": "Multimedia",
+        "Description": "Unofficial player for your DI.FM and RadioTunes favorites (Premium account required)",
+        "EnabledByDefault": true,
+        "Icon": "radio",
+        "Id": "io.github.palamedes.musicwidget",
+        "License": "MIT",
+        "Name": "Music Widget (DI.FM & RadioTunes)",
+        "Version": "0.1.0",
+        "Website": "https://github.com/palamedes/music-widget"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

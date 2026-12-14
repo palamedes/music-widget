@@ -1,0 +1,4 @@
+[D-BUS Service]
+Name=io.github.palamedes.MusicWidget
+Exec=@BIN@/music-widget-helper daemon
+SystemdService=music-widget.service

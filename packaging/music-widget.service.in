@@ -1,0 +1,15 @@
+[Unit]
+Description=Music Widget background player (unofficial DI.FM / RadioTunes client)
+Documentation=https://github.com/palamedes/music-widget
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+Type=dbus
+BusName=io.github.palamedes.MusicWidget
+ExecStart=@BIN@/music-widget-helper daemon
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=graphical-session.target

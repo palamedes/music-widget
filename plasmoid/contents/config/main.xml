@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="networks" type="StringList">
+      <label>Networks shown as tabs</label>
+      <default>di,radiotunes</default>
+    </entry>
+    <entry name="currentNetwork" type="String">
+      <label>Tab last selected</label>
+      <default>di</default>
+    </entry>
+    <entry name="view" type="String">
+      <label>favorites or all</label>
+      <default>favorites</default>
+    </entry>
+    <entry name="quality" type="String">
+      <label>Stream set (premium_high, premium, premium_medium)</label>
+      <default>premium_high</default>
+    </entry>
+    <entry name="showNowPlaying" type="Bool">
+      <label>Show the current track and album art</label>
+      <default>true</default>
+    </entry>
+    <entry name="trackNotifications" type="Bool">
+      <label>Notify when the track changes</label>
+      <default>true</default>
+    </entry>
+    <entry name="browseAll" type="Bool">
+      <label>Allow browsing all channels</label>
+      <default>true</default>
+    </entry>
+    <entry name="showQualityPicker" type="Bool">
+      <label>Show the quality button on the card</label>
+      <default>true</default>
+    </entry>
+  </group>
+</kcfg>

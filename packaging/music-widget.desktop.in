@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Music Widget
+Comment=Unofficial DI.FM / RadioTunes player (background helper)
+Icon=radio
+Exec=@BIN@/music-widget-helper daemon
+NoDisplay=true
+Categories=AudioVideo;Audio;Player;
